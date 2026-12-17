@@ -102,7 +102,7 @@ input[type=date]::-webkit-date-and-time-value{text-align:left}
 @media (prefers-reduced-motion:reduce){.cal{animation:none}}
 textarea{resize:vertical;min-height:62px}
 input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
-.check{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px}
+.check{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px}.cbx{display:inline-flex;align-items:center;padding:10px 6px 10px 10px;margin:-10px -6px -10px -10px;cursor:pointer}
 .note{font-size:13px;color:var(--muted);margin:0}
 hr{border:0;border-top:1px solid var(--line);margin:0;width:100%;flex:none}
 details{flex:none}
@@ -1057,7 +1057,7 @@ html.embed header .brand{display:none}
     <div class="field"><label for="matter">Angelegenheit</label><textarea id="matter" rows="2"></textarea></div>
     <div class="field"><label for="period">Leistungszeitraum</label><input type="text" id="period" autocomplete="off"></div>
     <div class="field"><label for="net">Honorar netto in Euro</label><input type="text" id="net" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
-    <label class="check" for="vat"><input type="checkbox" id="vat" checked> 20 % Umsatzsteuer verrechnen</label>
+    <div class="check"><label class="cbx" for="vat"><input type="checkbox" id="vat" checked aria-labelledby="vatTx"></label><span id="vatTx">20 % Umsatzsteuer verrechnen</span></div>
     <div class="field" id="noteBox" hidden><label for="whyBtn">Warum wird keine USt verrechnet?</label>
       <button type="button" id="whyBtn" class="selbtn" aria-haspopup="dialog"><span id="whyNow">Grund wählen …</span></button>
       <select id="noteWhy" hidden tabindex="-1" aria-hidden="true"><option value="">Grund wählen …</option><option value="rc">Unternehmer im EU-Ausland · Reverse Charge</option><option value="third">Unternehmer im Drittland · nicht steuerbar</option><option value="klein">Kleinunternehmerregelung · § 6 Abs. 1 Z 27 UStG</option><option value="exempt">Steuerbefreite Leistung · § 6 UStG</option><option value="dom">Innerstaatliches Reverse Charge · § 19 UStG</option><option value="abroad">Grundstück im Ausland · nicht steuerbar</option><option value="own">Eigener Text</option></select>
