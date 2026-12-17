@@ -1019,7 +1019,7 @@ html.embed header .brand{display:none}
     <button type="button" id="vArchive" class="ghost">Archiv</button>
     <button type="button" id="vEdit" class="ghost">Zurück zur Honorarnote</button>
   </div>
-  <h1>Honorarnote erstellen</h1>
+  <h1>Invoice Lab</h1>
   <div class="tabs" role="tablist" aria-label="Ansicht">
     <button type="button" id="tabForm" role="tab" aria-selected="true">Eingabe</button>
     <button type="button" id="tabPrev" role="tab" aria-selected="false">Vorschau</button>
@@ -3462,7 +3462,7 @@ var MONT={"m": "AAEAAAAPAIAAAwBwR0RFRgKZAqgAAEBQAAAAOkdQT1NEdkx1AABAjAAAACBHU1VC
   function view(t,o){
     if(o==null)o=curPane();
     document.body.setAttribute("data-view",t);var n=curPane();document.body.setAttribute("data-dir",n>o?"f":n<o?"b":"");tabMarks();if(typeof sheet==="function")sheet(false);
-    document.querySelector("h1").textContent=t==="archive"?"Honorarnoten":"Honorarnote erstellen";
+    document.querySelector("h1").textContent=t==="archive"?"Honorarnoten":"Invoice Lab";
     if(t==="archive")renderArchive();
   }
   $("vArchive").addEventListener("click",function(){view("archive");});
@@ -4002,7 +4002,7 @@ var MONT={"m": "AAEAAAAPAIAAAwBwR0RFRgKZAqgAAEBQAAAAOkdQT1NEdkx1AABAjAAAACBHU1VC
   var header=document.querySelector("header"),form=$("f"),arch=$("archiv");if(!header||!form||!arch)return;
   function lt(t){var d=document.createElement("div");d.className="lt";d.setAttribute("aria-hidden","true");
     var h=document.createElement("span");h.className="h";h.textContent=t;d.appendChild(h);return d;}
-  form.insertBefore(lt("Honorarnote"),form.firstChild);
+  form.insertBefore(lt("Invoice Lab"),form.firstChild);
   var al=arch.querySelector(".alist")||arch;al.insertBefore(lt("Archiv"),al.firstChild);
   var IC={tabForm:'<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>',
     tabPrev:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>',

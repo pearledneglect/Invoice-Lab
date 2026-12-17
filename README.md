@@ -1,4 +1,4 @@
-# BlackOak Honorarnote · Invoice Lab – standalone version (build v25, 17.12.2026, new look on phone, tablet and computer)
+# BlackOak Honorarnote · Invoice Lab – standalone version (build v26, 17.12.2026, new look on phone, tablet and computer)
 
 The app outside Claude. Code only, no client data.
 
@@ -11,4 +11,4 @@ Standalone means: this app keeps its own Archiv in the phone's browser. It is no
 
 As an iPhone home-screen app: put the files on the web (GitHub Pages), open the page in Safari, then Teilen > Zum Home-Bildschirm. Saving then goes through the share sheet.
 
-Files: Invoice Lab.html (one file, for double-click), index.html (for the web), the two Adventor fonts, manifest.webmanifest, sw.js (offline cache, v25), the icons.
+Files: Invoice Lab.html (one file, for double-click), index.html (for the web), the two Adventor fonts, manifest.webmanifest, sw.js (offline cache, v26), the icons.

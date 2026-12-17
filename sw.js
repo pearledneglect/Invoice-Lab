@@ -1,4 +1,4 @@
-const CACHE = "honorarnote-v25";
+const CACHE = "honorarnote-v26";
 const FILES = ["./", "index.html", "Adventor-regular.ttf", "Adventor-bold.ttf", "manifest.webmanifest",
   "apple-touch-icon.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
